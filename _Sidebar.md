@@ -1,5 +1,4 @@
-  * [keras](./keras)
-    * [demo](./keras%3A-demo)
+  * keras
     * [自定义layers](./keras%3A-自定义layers)
 
 
