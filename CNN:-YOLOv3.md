@@ -171,5 +171,5 @@ recall_50 = iou>0.5; recall_75 = iou>0.75
 - 训练中添加没有object的图片, 应该是没用的, 因为不会产生loss
 
 
-## refer
+## references
 [Keras代码](https://github.com/experiencor/keras-yolo3)
